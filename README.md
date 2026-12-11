@@ -51,8 +51,7 @@ A lightweight Node.js service that reads data from serial devices and exposes th
 ## GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mortezam037&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="Morteza's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mortezam037&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+  <a href="https://github.com/mortezam037?tab=overview&from=2026-01-01&to=2026-12-31"><img src="https://ghchart.rshah.org/mortezam037" alt="Morteza's GitHub contribution chart" /></a>
 </p>
 
 ---
