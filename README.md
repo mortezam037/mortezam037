@@ -25,11 +25,14 @@ I am currently exploring LLM and RAG applications, event-driven systems, and IoT
 - **Data and infrastructure:** MySQL, Redis, Linux, Docker
 - **Integrations:** MQTT, WebSockets, serial devices
 
-## Selected public projects
+## Public project
 
 - **[SerialPort HTTP Bridge](https://github.com/mortezam037/serialport-http-bridge)** — A small Node.js service that reads serial-device data and makes the latest value available through an HTTP API.
-- **[Python Image Processing](https://github.com/mortezam037/Python_ImageProcessing)** — Python implementations of digital image-processing examples and algorithms.
-- **[NeuralNetworkFromScratch](https://github.com/mortezam037/NeuralNetworkFromScratch)** — Hands-on neural-network experiments, including multilayer perceptron and Hopfield learning notebooks.
+
+## Study repositories
+
+- **[Python Image Processing](https://github.com/mortezam037/Python_ImageProcessing)** — A forked study repository with Python versions of digital image-processing examples.
+- **[NeuralNetworkFromScratch](https://github.com/mortezam037/NeuralNetworkFromScratch)** — A forked notebook collection covering multilayer perceptron, Hopfield learning, and neural-network experiments.
 
 ## Other project areas
 
