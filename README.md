@@ -48,12 +48,6 @@ A lightweight Node.js service that reads data from serial devices and exposes th
 - [Python Image Processing](https://github.com/mortezam037/Python_ImageProcessing) — Python implementations of digital image-processing examples.
 - [Neural Network From Scratch](https://github.com/mortezam037/NeuralNetworkFromScratch) — Jupyter notebooks covering MLP, Hopfield learning, and neural-network experiments.
 
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/mortezam037?tab=overview&from=2026-01-01&to=2026-12-31"><img src="https://ghchart.rshah.org/mortezam037" alt="Morteza's GitHub contribution chart" /></a>
-</p>
-
 ---
 
 <p align="center"><strong>Open to thoughtful collaboration on backend platforms, applied AI, and real-time systems.</strong></p>
